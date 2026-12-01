@@ -32,10 +32,10 @@ This is the public engineering home of the [Altium Developer Center](https://dev
 
 Two [Model Context Protocol](https://modelcontextprotocol.io/) servers let Claude, VS Code and other MCP clients read and work on your designs.
 
-| MCP server | Where it runs | What your assistant can do | Docs |
-|---|---|---|---|
-| **Altium Designer MCP Server** | Inside Altium Designer, on your PC | Read the open schematic, run ERC, read project history, leave Altium 365 comments, create schematic symbols | [Reference](https://docs.developer.altium.com/ad-mcp-docs/) |
-| **Altium 365 MCP Server** | In the cloud at `https://mcp.altium.com` | List workspace projects, read and render the schematic of any revision, compare revisions and variants, manage comments | [Reference](https://docs.developer.altium.com/platform-mcp-docs/) |
+| MCP server | What your assistant can do | Docs |
+|---|---|---|
+| [**Altium Designer MCP Server**](https://github.com/AltiumDeveloper/ad-mcp-docs) | Read the open schematic, run ERC, read project history, leave Altium 365 comments, create schematic symbols | [Reference](https://docs.developer.altium.com/ad-mcp-docs/) |
+| [**Altium 365 MCP Server**](https://github.com/AltiumDeveloper/platform-mcp-docs) | List workspace projects, read and render the schematic of any revision, compare revisions and variants, manage comments | [Reference](https://docs.developer.altium.com/platform-mcp-docs/) |
 
 **Coding with an AI agent?** Every docs site publishes an `llms.txt` you can point it at:
 [Altium 365 API](https://docs.developer.altium.com/platform-api-docs/llms.txt) · [Altium Designer SDK](https://docs.developer.altium.com/ad-sdk-docs/llms.txt) · [Octopart API](https://docs.developer.altium.com/octopart-api-docs/llms.txt) · [Altium Designer MCP](https://docs.developer.altium.com/ad-mcp-docs/llms.txt) · [Altium 365 MCP](https://docs.developer.altium.com/platform-mcp-docs/llms.txt)
